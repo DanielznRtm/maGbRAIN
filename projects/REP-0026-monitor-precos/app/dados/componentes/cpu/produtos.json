@@ -1959,6 +1959,16 @@
   "marketplace": true,
   "visto_ultimo": "2026-12-12"
  },
+ "161618": {
+  "visto_primeiro": "2026-12-12",
+  "titulo": "Processador AMD Ryzen 5 5600X, 3.7GHz, Cache 32MB, AM4, 6 Núcleos,  12 Threads - 100-100000065BOX",
+  "grupo": "Ryzen 5 5600X",
+  "marca": "AMD",
+  "link": "https://www.kabum.com.br/produto/161618/processador-amd-ryzen-5-5600x-3-7ghz-cache-32mb-am4-6-nucleos-12-threads-100-100000065box",
+  "fabricante": "AMD",
+  "marketplace": true,
+  "visto_ultimo": "2026-12-12"
+ },
  "162097": {
   "visto_primeiro": "2026-12-10",
   "titulo": "Processador Intel Core I5-10400F, 2.9GHz (4.3GHz Turbo), Hexa Core, Cache 12MB, LGA 1200 - BX8070110400F",
@@ -2406,6 +2416,16 @@
   "marca": "Intel",
   "link": "https://www.kabum.com.br/produto/352516/processador-intel-i7-12700f-2-1ghz-4-9ghz-turbo-cache-25mb-20-threads-dual-core-lga-1700-bx8071512700f",
   "fabricante": "Intel",
+  "marketplace": true,
+  "visto_ultimo": "2026-12-12"
+ },
+ "355263": {
+  "visto_primeiro": "2026-12-12",
+  "titulo": "Processador AMD Ryzen 5 5600, 3.5GHz (4.4GHz Turbo), AM4 - 100-100000927BOX",
+  "grupo": "Ryzen 5 5600",
+  "marca": "AMD",
+  "link": "https://www.kabum.com.br/produto/355263/processador-amd-ryzen-5-5600-3-5ghz-4-4ghz-turbo-am4-100-100000927box",
+  "fabricante": "AMD",
   "marketplace": true,
   "visto_ultimo": "2026-12-12"
  },
@@ -3047,7 +3067,7 @@
   "link": "https://www.kabum.com.br/produto/527229/processador-intel-i5-9500-4-40ghz-9mb-cache-fclga1151",
   "fabricante": "Intel",
   "marketplace": true,
-  "visto_ultimo": "2026-12-11"
+  "visto_ultimo": "2026-12-12"
  },
  "531209": {
   "visto_primeiro": "2026-12-10",

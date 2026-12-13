@@ -1593,7 +1593,7 @@
   "link": "https://www.kabum.com.br/produto/1055132/memoria-ram-patriot-viper-steel-ddr4-8gb-3200mhz-rgb-preto-pvsr48g320c8-",
   "fabricante": "Patriot",
   "marketplace": true,
-  "visto_ultimo": "2026-12-11"
+  "visto_ultimo": "2026-12-12"
  },
  "1055133": {
   "visto_primeiro": "2026-12-09",
@@ -2385,7 +2385,7 @@
   "link": "https://www.kabum.com.br/produto/1055767/memoria-ram-keepdata-ddr4-16gb-2666mhz-kd26n19-16g",
   "fabricante": "KEEPDATA",
   "marketplace": true,
-  "visto_ultimo": "2026-12-11"
+  "visto_ultimo": "2026-12-12"
  },
  "1055768": {
   "visto_primeiro": "2026-12-09",
@@ -2577,7 +2577,7 @@
   "link": "https://www.kabum.com.br/produto/1055805/memoria-ram-macrovip-max-ddr4-16gb-3200mhz-mvx32n16-16",
   "fabricante": "MACROVIP",
   "marketplace": true,
-  "visto_ultimo": "2026-12-11"
+  "visto_ultimo": "2026-12-12"
  },
  "1055811": {
   "visto_primeiro": "2026-12-09",
@@ -2589,7 +2589,7 @@
   "link": "https://www.kabum.com.br/produto/1055811/memoria-ram-corsair-vengeance-lpx-ddr4-8gb-3200-mhz-preto-cmk8gx4m1e3200c16-",
   "fabricante": "Corsair",
   "marketplace": true,
-  "visto_ultimo": "2026-12-11"
+  "visto_ultimo": "2026-12-12"
  },
  "1055815": {
   "visto_primeiro": "2026-12-09",
@@ -2661,7 +2661,7 @@
   "link": "https://www.kabum.com.br/produto/1056028/memoria-ram-adata-xpg-gammix-d35-ddr4-8gb-3200mhz-branco-ax4u32008g16a-swhd35-",
   "fabricante": "Adata",
   "marketplace": true,
-  "visto_ultimo": "2026-12-11"
+  "visto_ultimo": "2026-12-12"
  },
  "1056049": {
   "visto_primeiro": "2026-12-09",
@@ -3596,6 +3596,18 @@
   "kit": null,
   "link": "https://www.kabum.com.br/produto/1081518/memoria-ram-aitek-16gb-ddr4-2666mhz-desktop-ara-2616p",
   "fabricante": "Aitek",
+  "marketplace": true,
+  "visto_ultimo": "2026-12-12"
+ },
+ "1081520": {
+  "visto_primeiro": "2026-12-12",
+  "titulo": "Kit 2 Memórias Ram Kingston Fury Beast, 16gb (2x8GB), Ddr4, 3200mhz, Cl16, Preto",
+  "tipo": "DDR4",
+  "gb": 16,
+  "mhz": 3200,
+  "kit": "2x8GB",
+  "link": "https://www.kabum.com.br/produto/1081520/kit-2-memorias-ram-kingston-fury-beast-16gb-2x8gb-ddr4-3200mhz-cl16-preto",
+  "fabricante": "Kingston",
   "marketplace": true,
   "visto_ultimo": "2026-12-12"
  },
@@ -4881,7 +4893,7 @@
   "link": "https://www.kabum.com.br/produto/1091941/memoria-ram-kingston-fury-beast-rgb-32gb-ddr5-6400mhz-preta",
   "fabricante": "Kingston",
   "marketplace": true,
-  "visto_ultimo": "2026-12-11"
+  "visto_ultimo": "2026-12-12"
  },
  "1091997": {
   "visto_primeiro": "2026-12-12",
@@ -7918,6 +7930,18 @@
   "fabricante": "Corsair",
   "marketplace": true,
   "visto_ultimo": "2026-12-11"
+ },
+ "707935": {
+  "visto_primeiro": "2026-12-12",
+  "titulo": "Memória Crucial 16gb Ddr5 5600mhz Ct16g56c46u5",
+  "tipo": "DDR5",
+  "gb": 16,
+  "mhz": 5600,
+  "kit": null,
+  "link": "https://www.kabum.com.br/produto/707935/mem-ria-crucial-16gb-ddr5-5600mhz-ct16g56c46u5",
+  "fabricante": "Crucial",
+  "marketplace": true,
+  "visto_ultimo": "2026-12-12"
  },
  "708328": {
   "visto_primeiro": "2026-12-09",

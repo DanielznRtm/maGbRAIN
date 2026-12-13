@@ -2100,6 +2100,17 @@
   "marketplace": false,
   "visto_ultimo": "2026-12-12"
  },
+ "714566": {
+  "visto_primeiro": "2026-12-12",
+  "titulo": "Placa de Vídeo Gigabyte RTX 5070 Ti EAGLE OC ICE SFF 16G NVIDIA GeForce, 16GB GDDR7, 256bits, RGB, DLSS, Ray Tracing - 9VN507TEOI-00-G10",
+  "grupo": "RTX 5070 Ti",
+  "marca": "NVIDIA",
+  "vram": 16,
+  "link": "https://www.kabum.com.br/produto/714566/placa-de-video-gigabyte-rtx-5070-ti-eagle-oc-ice-sff-16g-nvidia-geforce-16gb-gddr7-256bits-rgb-dlss-ray-tracing-9vn507teoi-00-g10",
+  "fabricante": "Gigabyte",
+  "marketplace": false,
+  "visto_ultimo": "2026-12-12"
+ },
  "714568": {
   "visto_primeiro": "2026-12-10",
   "titulo": "Placa de Vídeo Gigabyte RTX 5070 Ti WINDFORCE OC SFF 16G NVIDIA GeForce, 16GB GDDR7, 256bits, DLSS, Ray Tracing - 9VN507TWO-00-G10",
@@ -2582,7 +2593,7 @@
   "link": "https://www.kabum.com.br/produto/877496/placa-de-video-rtx-5060-windforce-oc-nvidia-gigabyte-8gb-gddr7-128-bits-9vn5060wo-00-g10",
   "fabricante": "Gigabyte",
   "marketplace": true,
-  "visto_ultimo": "2026-12-10"
+  "visto_ultimo": "2026-12-12"
  },
  "878603": {
   "visto_primeiro": "2026-12-10",
@@ -2890,7 +2901,7 @@
   "link": "https://www.kabum.com.br/produto/928108/placa-de-video-palit-geforce-rtx-5060-8gb-oc-128bits-gddr7-infinity-3-ne75060t19p1-gb2063s",
   "fabricante": "PALIT",
   "marketplace": true,
-  "visto_ultimo": "2026-12-11"
+  "visto_ultimo": "2026-12-12"
  },
  "928109": {
   "visto_primeiro": "2026-12-10",
