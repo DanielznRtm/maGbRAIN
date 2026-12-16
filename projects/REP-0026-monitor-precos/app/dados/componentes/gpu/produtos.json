@@ -21,6 +21,17 @@
   "marketplace": false,
   "visto_ultimo": "2026-12-16"
  },
+ "1003353": {
+  "visto_primeiro": "2026-12-16",
+  "titulo": "Placa De Vídeo PCyes Nvidia Geforce Gtx1660 Super, 6gb Gddr6, 192-bit, Dual Fan, HDMI, Display Port E Dvi - Pvx1660s62f",
+  "grupo": "GTX 1660 Super",
+  "marca": "NVIDIA",
+  "vram": 6,
+  "link": "https://www.kabum.com.br/produto/1003353/placa-de-video-pcyes-gpu-nvidia-geforce-gtx-1660-super-6gb-gddr6-192-bit-dual-fan-full-size-pa1660s6gr6df",
+  "fabricante": "PCYES",
+  "marketplace": true,
+  "visto_ultimo": "2026-12-16"
+ },
  "1003842": {
   "visto_primeiro": "2026-12-10",
   "titulo": "Placa De Video Rx 590 8GB Ddr5 256bits PCwinmax - Preto",
@@ -899,7 +910,7 @@
   "link": "https://www.kabum.com.br/produto/1078332/placa-de-video-amd-radeon-rx-7600-8gb-gddr6-128-bits-projeto-edge-pvr760008gbpedfv02-pcyes",
   "fabricante": "PCYES",
   "marketplace": true,
-  "visto_ultimo": "2026-12-15"
+  "visto_ultimo": "2026-12-16"
  },
  "1078393": {
   "visto_primeiro": "2026-12-10",
@@ -1018,6 +1029,17 @@
   "marca": "NVIDIA",
   "vram": 16,
   "link": "https://www.kabum.com.br/produto/1084660/placa-de-video-galax-geforce-rtx-5080-hof-gaming-16gb-gddr7-256-bits-triple-fan-dlss-4-58nzn6mdcxho",
+  "fabricante": "Galax",
+  "marketplace": true,
+  "visto_ultimo": "2026-12-16"
+ },
+ "1085248": {
+  "visto_primeiro": "2026-12-16",
+  "titulo": "Placa De Vídeo Galax Geforce RTX 5060 Ti 1-Click Oc V2 8GB 8GB Gddr7 128-bit - 56isn8mdeher",
+  "grupo": "RTX 5060 Ti",
+  "marca": "NVIDIA",
+  "vram": 8,
+  "link": "https://www.kabum.com.br/produto/1085248/placa-de-video-galax-geforce-rtx-5060-ti-1-click-oc-v2-8gb-8gb-gddr7-128-bit-56isn8mdeher",
   "fabricante": "Galax",
   "marketplace": true,
   "visto_ultimo": "2026-12-16"
@@ -1803,6 +1825,17 @@
   "marketplace": true,
   "visto_ultimo": "2026-12-16"
  },
+ "384627": {
+  "visto_primeiro": "2026-12-16",
+  "titulo": "Placa de Vídeo RTX 3060 Ventus 2X MSI NVIDIA GeForce,  12GB GDDR6, DLSS, Ray Tracing - RTX 3060 Ventus 2X 12G OC",
+  "grupo": "RTX 3060",
+  "marca": "NVIDIA",
+  "vram": 12,
+  "link": "https://www.kabum.com.br/produto/384627/placa-de-video-rtx-3060-ventus-2x-msi-nvidia-geforce-12gb-gddr6-dlss-ray-tracing-rtx-3060-ventus-2x-12g-oc",
+  "fabricante": "MSI",
+  "marketplace": false,
+  "visto_ultimo": "2026-12-16"
+ },
  "458704": {
   "visto_primeiro": "2026-12-10",
   "titulo": "Placa De Vídeo Pcyes Nvidia Geforce Gtx 1050 Ti, 4 GB Gddr5, 128bits, Dual Fan, Graffiti Series",
@@ -1867,6 +1900,17 @@
   "link": "https://www.kabum.com.br/produto/525561/placa-de-video-inno3d-twin-x2-rtx-3050-nvidia-geforce-6gb-gddr6-n30502-06d6-1880va60",
   "fabricante": "Inno3d",
   "marketplace": false,
+  "visto_ultimo": "2026-12-16"
+ },
+ "531113": {
+  "visto_primeiro": "2026-12-16",
+  "titulo": "Placa De Vídeo Duex Radeon, AMD, 8GB, DDR5 - Rx580-8gd5",
+  "grupo": "RX 580",
+  "marca": "AMD",
+  "vram": 8,
+  "link": "https://www.kabum.com.br/produto/531113/placa-de-video-duex-radeon-amd-8gb-ddr5-rx580-8gd5",
+  "fabricante": "Duex",
+  "marketplace": true,
   "visto_ultimo": "2026-12-16"
  },
  "538966": {
@@ -2529,6 +2573,17 @@
   "marketplace": true,
   "visto_ultimo": "2026-12-16"
  },
+ "754154": {
+  "visto_primeiro": "2026-12-16",
+  "titulo": "Placa De Vídeo Gigabyte Geforce RTX 5070 Aero Oc 12gb Gddr7 192 Bits - Gv-n5070aero Oc-12gd",
+  "grupo": "RTX 5070",
+  "marca": "NVIDIA",
+  "vram": 12,
+  "link": "https://www.kabum.com.br/produto/754154/placa-de-video-gigabyte-geforce-rtx-5070-aero-oc-12gb-gddr7-192-bits-gv-n5070aero-oc-12gd",
+  "fabricante": "Gigabyte",
+  "marketplace": true,
+  "visto_ultimo": "2026-12-16"
+ },
  "755113": {
   "visto_primeiro": "2026-12-10",
   "titulo": "Placa De Vídeo Gigabyte Geforce RTX 5070 Windforce Oc Sff 12gb Gddr7 192 Bits - Gv-n5070wf3oc-12gd",
@@ -2736,7 +2791,7 @@
   "link": "https://www.kabum.com.br/produto/877496/placa-de-video-rtx-5060-windforce-oc-nvidia-gigabyte-8gb-gddr7-128-bits-9vn5060wo-00-g10",
   "fabricante": "Gigabyte",
   "marketplace": true,
-  "visto_ultimo": "2026-12-15"
+  "visto_ultimo": "2026-12-16"
  },
  "877497": {
   "visto_primeiro": "2026-12-16",
@@ -2980,6 +3035,17 @@
   "marketplace": true,
   "visto_ultimo": "2026-12-16"
  },
+ "905341": {
+  "visto_primeiro": "2026-12-16",
+  "titulo": "Placa De Vídeo Msi Nvidia Geforce RTX 5050 Ventus 2x Oc, 8GB, Gddr6, Dlss, Ray Tracing, 912-v538-010",
+  "grupo": "RTX 5050",
+  "marca": "NVIDIA",
+  "vram": 8,
+  "link": "https://www.kabum.com.br/produto/905341/placa-de-video-rtx5050-8gb-gddr6-128bits-msi-ventus-2x-oc-912-v538-0",
+  "fabricante": "MSI",
+  "marketplace": true,
+  "visto_ultimo": "2026-12-16"
+ },
  "906302": {
   "visto_primeiro": "2026-12-10",
   "titulo": "Placa De Vídeo Zotac Gaming Nvidia Geforce RTX 5060 Ti Twin Edge Oc, 8GB, Gddr7, Dlss, Ray Tracing, Zt-b50610h-10m",
@@ -3055,7 +3121,7 @@
   "link": "https://www.kabum.com.br/produto/928108/placa-de-video-palit-geforce-rtx-5060-8gb-oc-128bits-gddr7-infinity-3-ne75060t19p1-gb2063s",
   "fabricante": "PALIT",
   "marketplace": true,
-  "visto_ultimo": "2026-12-15"
+  "visto_ultimo": "2026-12-16"
  },
  "928109": {
   "visto_primeiro": "2026-12-10",
@@ -3099,7 +3165,7 @@
   "link": "https://www.kabum.com.br/produto/934697/placa-de-video-palit-geforce-rtx-5060-dual-8gb-gddr7-128bits-ne75060019p1-gb2063d",
   "fabricante": "Outros",
   "marketplace": true,
-  "visto_ultimo": "2026-12-15"
+  "visto_ultimo": "2026-12-16"
  },
  "934699": {
   "visto_primeiro": "2026-12-10",
@@ -3220,7 +3286,7 @@
   "link": "https://www.kabum.com.br/produto/984610/gpu-asrock-rx-7600-8gb-challenger-pro-oc-gddr6-128-bits-3x-dp-1x-hdmi-90-ga62zz-00uanf",
   "fabricante": "ASRock",
   "marketplace": true,
-  "visto_ultimo": "2026-12-11"
+  "visto_ultimo": "2026-12-16"
  },
  "986001": {
   "visto_primeiro": "2026-12-10",

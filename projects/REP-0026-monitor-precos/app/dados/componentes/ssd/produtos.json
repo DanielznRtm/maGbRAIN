@@ -448,7 +448,7 @@
   "link": "https://www.kabum.com.br/produto/1028128/ssd-cusu-256gb-nvme-m-2-2280-pcie-gen3-x4-ate-3500mb-s",
   "fabricante": "Outros",
   "marketplace": true,
-  "visto_ultimo": "2026-12-15"
+  "visto_ultimo": "2026-12-16"
  },
  "1028129": {
   "visto_primeiro": "2026-12-10",
@@ -547,7 +547,7 @@
   "link": "https://www.kabum.com.br/produto/1032077/ssd-fnx-gamer-480gb-sata-iii-2-5-leitura-e-gravacao-500-mb-s-450mb-s-sfnx17-480g",
   "fabricante": "Outros",
   "marketplace": true,
-  "visto_ultimo": "2026-12-15"
+  "visto_ultimo": "2026-12-16"
  },
  "1032925": {
   "visto_primeiro": "2026-12-10",
@@ -965,7 +965,7 @@
   "link": "https://www.kabum.com.br/produto/1052991/ssd-m-2-nvme-480gb-patriot-p310-leitura-1700mb-s-e-gravacao-1500mb-s",
   "fabricante": "Patriot",
   "marketplace": true,
-  "visto_ultimo": "2026-12-15"
+  "visto_ultimo": "2026-12-16"
  },
  "1053726": {
   "visto_primeiro": "2026-12-10",
@@ -2054,7 +2054,7 @@
   "link": "https://www.kabum.com.br/produto/1064826/ssd-lexar-nq790-512gb-m-2-2280-nvme-pcie-lnq790x512g-rnnng",
   "fabricante": "Lexar",
   "marketplace": true,
-  "visto_ultimo": "2026-12-15"
+  "visto_ultimo": "2026-12-16"
  },
  "1064827": {
   "visto_primeiro": "2026-12-10",
@@ -2373,7 +2373,7 @@
   "link": "https://www.kabum.com.br/produto/1074694/ssd-patriot-p300-256gb-m-2-nvme-pcie-3-0-x4-preto",
   "fabricante": "Patriot",
   "marketplace": true,
-  "visto_ultimo": "2026-12-15"
+  "visto_ultimo": "2026-12-16"
  },
  "1075932": {
   "visto_primeiro": "2026-12-10",
@@ -2967,7 +2967,7 @@
   "link": "https://www.kabum.com.br/produto/1091967/ssd-sandisk-520-2tb-2-5-sata-iii-560mb-s",
   "fabricante": "SanDisk",
   "marketplace": true,
-  "visto_ultimo": "2026-12-15"
+  "visto_ultimo": "2026-12-16"
  },
  "1091968": {
   "visto_primeiro": "2026-12-10",
@@ -3246,7 +3246,7 @@
  },
  "1098684": {
   "visto_primeiro": "2026-12-16",
-  "titulo": "SSD Nvme 128 Gb Oxybr OxygoNVME4/128, Lê: 3.000 Mb/s, Grava: 2.500 Mb/s, Gar: T9m",
+  "titulo": "SSD Nvme 128 Gb Oxybr OxygoNVME4/128, Lê: 3.000 Mb/s, Grava: 2.500 Mb/s",
   "grupo": "NVMe 120 GB",
   "tipo": "NVMe",
   "gb": 128,
@@ -3290,11 +3290,22 @@
  },
  "1098730": {
   "visto_primeiro": "2026-12-16",
-  "titulo": "SSD Sata3 120 Gb Oxybr, Oxybr400/120, Lê: 550 Mb/s, Grava: 500 Mb/s, 2.5\", Gar: T9m",
+  "titulo": "SSD Sata3 120 Gb Oxybr, Oxybr400/120, Lê: 550 Mb/s, Grava: 500 Mb/s, 2.5\"",
   "grupo": "SATA 120 GB",
   "tipo": "SATA",
   "gb": 120,
   "link": "https://www.kabum.com.br/produto/1098730/ssd-sata3-120-gb-oxybr-oxybr400-120-le-550-mb-s-grava-500-mb-s-2-5-gar-t9m",
+  "fabricante": "Outros",
+  "marketplace": true,
+  "visto_ultimo": "2026-12-16"
+ },
+ "1099081": {
+  "visto_primeiro": "2026-12-16",
+  "titulo": "SSD Msata  128GB M.2.",
+  "grupo": "SATA 120 GB",
+  "tipo": "SATA",
+  "gb": 128,
+  "link": "https://www.kabum.com.br/produto/1099081/ssd-msata-128gb-m-2-",
   "fabricante": "Outros",
   "marketplace": true,
   "visto_ultimo": "2026-12-16"
@@ -4232,7 +4243,7 @@
   "link": "https://www.kabum.com.br/produto/379756/ssd-sandisk-sn850x-gaming-storage-1tb-m-2-2280-pcie-gen4x4-nvme-leitura-7300-mb-s-e-gravacao-6300-mb-s-preto-wds100t2x0e",
   "fabricante": "SanDisk",
   "marketplace": false,
-  "visto_ultimo": "2026-12-15"
+  "visto_ultimo": "2026-12-16"
  },
  "379757": {
   "visto_primeiro": "2026-12-10",
@@ -4333,6 +4344,17 @@
   "marketplace": true,
   "visto_ultimo": "2026-12-13"
  },
+ "396496": {
+  "visto_primeiro": "2026-12-16",
+  "titulo": "SSD Kingston Nv2 250Gb, M.2 2280 Pcie, Nvme, Leitura: 3000 Mb/s e Gravação: 1300 Mb/se Preto",
+  "grupo": "NVMe 240-256 GB",
+  "tipo": "NVMe",
+  "gb": 250,
+  "link": "https://www.kabum.com.br/produto/396496/ssd-kingston-nv2-250gb-m-2-2280-pcie-nvme-leitura-3000-mb-s-e-gravacao-1300-mb-se-preto",
+  "fabricante": "Kingston",
+  "marketplace": true,
+  "visto_ultimo": "2026-12-16"
+ },
  "398537": {
   "visto_primeiro": "2026-12-10",
   "titulo": "SSD Kingston FURY Renegade, 4TB, M.2 2280, PCIe 4.0 x4, NVMe, Leitura: 7300 MB/s, Gravação: 7000 MB/s, Preto - SFYRDK/4000G",
@@ -4366,6 +4388,17 @@
   "marketplace": true,
   "visto_ultimo": "2026-12-16"
  },
+ "400812": {
+  "visto_primeiro": "2026-12-16",
+  "titulo": "SSD 1TB Kingston Nv2, M.2 2280 PCIe, NVMe, Leitura 3500MB/s, Gravação 2100MB/s - Snv2s/1000g",
+  "grupo": "NVMe 1 TB",
+  "tipo": "NVMe",
+  "gb": 1000,
+  "link": "https://www.kabum.com.br/produto/400812/ssd-1tb-kingston-nv2-m-2-2280-pcie-nvme-leitura-3500mb-s-gravacao-2100mb-s-snv2s-1000g",
+  "fabricante": "Kingston",
+  "marketplace": true,
+  "visto_ultimo": "2026-12-16"
+ },
  "400919": {
   "visto_primeiro": "2026-12-10",
   "titulo": "SSD 1TB Sata Iii 2.5Polegadas Skc600/1024g Kingston",
@@ -4385,6 +4418,17 @@
   "gb": 250,
   "link": "https://www.kabum.com.br/produto/400920/ssd-250gb-s700-hp-sata-3-2-5polegadas-2dp98aa-abb",
   "fabricante": "Hp",
+  "marketplace": true,
+  "visto_ultimo": "2026-12-16"
+ },
+ "400945": {
+  "visto_primeiro": "2026-12-16",
+  "titulo": "SSD Kingston Nv2 500GB, M.2 2280, NVME PCIE 4.0 X4, Leitura 3500MB/s E Gravação 2100MB/s, Preto - Snv2s/500g",
+  "grupo": "NVMe 480-512 GB",
+  "tipo": "NVMe",
+  "gb": 500,
+  "link": "https://www.kabum.com.br/produto/400945/ssd-kingston-nv2-500gb-m-2-2280-nvme-pcie-4-0-x4-leitura-3500mb-s-e-gravacao-2100mb-s-preto-snv2s-500g",
+  "fabricante": "Kingston",
   "marketplace": true,
   "visto_ultimo": "2026-12-16"
  },
@@ -5827,7 +5871,7 @@
   "link": "https://www.kabum.com.br/produto/632569/ssd-2tb-kingston-m-2-nvme-pcie-4-leitura-6000mb-s-gravacao-5000mb-s-nv3-snv3s-2000g",
   "fabricante": "Kingston",
   "marketplace": true,
-  "visto_ultimo": "2026-12-11"
+  "visto_ultimo": "2026-12-16"
  },
  "632571": {
   "visto_primeiro": "2026-12-10",
@@ -6621,6 +6665,17 @@
   "marketplace": true,
   "visto_ultimo": "2026-12-16"
  },
+ "874369": {
+  "visto_primeiro": "2026-12-16",
+  "titulo": "SSD Samsung 990 Evo Plus De 4 Tb Gen4 Nvme M.2 - Mz-v9s4t0b/am Compatível Com Ps5",
+  "grupo": "NVMe 4 TB",
+  "tipo": "NVMe",
+  "gb": 4000,
+  "link": "https://www.kabum.com.br/produto/874369/ssd-samsung-990-evo-plus-de-4-tb-gen4-nvme-m-2-mz-v9s4t0b-am-compativel-com-ps5",
+  "fabricante": "Samsung",
+  "marketplace": true,
+  "visto_ultimo": "2026-12-16"
+ },
  "877825": {
   "visto_primeiro": "2026-12-10",
   "titulo": "SSD Kingston A400, 960gb, Sata Iii, 500mbs, Sa400s37/960g",
@@ -6837,6 +6892,17 @@
   "tipo": "NVMe",
   "gb": 1000,
   "link": "https://www.kabum.com.br/produto/905658/nvme-1tb-xpg-mars-980-pro-m-2-2280-pcie-gen-5x4-leit-14000mb-s-grav-13000mb-s-smar-980p-1tci",
+  "fabricante": "XPG",
+  "marketplace": true,
+  "visto_ultimo": "2026-12-16"
+ },
+ "905659": {
+  "visto_primeiro": "2026-12-16",
+  "titulo": "SSD Xpg Mars 980 Blade, 1TB, M.2 2280 Nvme, Leitura 14000mbs E Gravação 10000mbs, Smar-980b-1tcs",
+  "grupo": "NVMe 1 TB",
+  "tipo": "NVMe",
+  "gb": 1000,
+  "link": "https://www.kabum.com.br/produto/905659/nvme-1tb-xpg-mars-980-blade-m-2-2280-pcie-gen-5x4-leit-14000mb-s-grav-13000mb-s-smar-980b-1tcs",
   "fabricante": "XPG",
   "marketplace": true,
   "visto_ultimo": "2026-12-16"
