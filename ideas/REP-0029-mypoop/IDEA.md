@@ -1,9 +1,9 @@
 ---
 id: REP-0029
 title: "MyPoop"
-status: inbox
+status: building
 owner: null
-site: ""
+site: mypoop/
 ---
 
 # MyPoop
@@ -28,4 +28,4 @@ Sugestões, não decisões humanas:
 - **Primeira entrega pequena:** um protótipo que tira a foto, deixa a pessoa marcar o tipo na escala de Bristol e dá pontos ao bichinho, tudo local, antes de classificação automática e comunidade.
 
 ## Próxima contribuição (opcional)
-Decidir o escopo da primeira versão (o que fica no aparelho, o que vai para a comunidade).
+Protótipo web em [projects/REP-0029-mypoop](../../projects/REP-0029-mypoop/README.md), com tudo guardado no aparelho e comparação entre Poops por link. Próximo passo: usar no celular por uma semana, confirmar as decisões em aberto do [DECISIONS](../../projects/REP-0029-mypoop/DECISIONS.md) e só então empacotar para Android.
