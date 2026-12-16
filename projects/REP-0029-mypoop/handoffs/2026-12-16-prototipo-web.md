@@ -1,6 +1,6 @@
 # Passagem de trabalho
 
-- Data e participante: 2026-12-16, autoria a confirmar
+- Data e participante: 2026-12-16, Daniel (DanielznRtm)
 - Agente/ambiente: Claude Code em Codespaces
 - Ideia e Issue: REP-0029, sem Issue
 - Branch: `feat/rep-0029-mypoop-web`
