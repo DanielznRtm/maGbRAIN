@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-16-mypoop-prototipo-web",
+  "date": "2026-12-16",
+  "ideas": ["REP-0029"],
+  "summary": "Protótipo web do MyPoop, em Next.js: diário pela escala de Bristol com foto, Poop que cresce com os registros, conteúdo educativo com fontes e comparação entre amigos por link, tudo guardado no aparelho.",
+  "types": ["code", "design", "test", "documentation"],
+  "participants": ["daniel"],
+  "attribution": "confirmed",
+  "attribution_source": "Daniel (DanielznRtm) conduziu a entrega em sessões com Claude Code em 16/12/2026 e confirmou que foi o único participante.",
+  "tools": ["Claude Code"],
+  "evidence": [
+    {"label": "Protótipo", "path": "projects/REP-0029-mypoop/app/page.js"},
+    {"label": "Passagem de trabalho", "path": "projects/REP-0029-mypoop/handoffs/2026-12-16-prototipo-web.md"},
+    {"label": "Migração para Next.js", "path": "projects/REP-0029-mypoop/handoffs/2026-12-16-nextjs.md"}
+  ]
+}
