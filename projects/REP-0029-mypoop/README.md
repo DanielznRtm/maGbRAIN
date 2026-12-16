@@ -14,23 +14,29 @@ Objetivo: um diário de cocô educativo que rende pontos para cuidar do **Poop**
 No navegador do aparelho (IndexedDB). Não há servidor, conta nem estatística de uso, e a página proíbe o navegador de se conectar a outros endereços (CSP). As fotos são reduzidas e perdem os metadados, inclusive localização. Limites conhecidos em [DECISIONS](DECISIONS.md).
 
 ## Usar e testar
-Nesta pasta, sem instalar nada (Node 20 ou mais novo para os testes):
+Site em [Next.js](https://nextjs.org/) (App Router), exportado como arquivos estáticos. Nesta pasta, com Node 20.9 ou mais novo:
 
-    npm start     # abre em http://localhost:8000
-    npm test      # regras do jogo, avisos, link e backup
+    npm install
+    npm run dev    # abre em http://localhost:3000
+    npm test       # regras do jogo, avisos, link e backup
+    npm run build  # gera o site em out/
+
+O uso offline só funciona no site gerado, não no `npm run dev`. Para publicar fora da raiz de um endereço, informe a pasta: `BASE_PATH=/maGbRAIN/mypoop npm run build`. O `pages.yml` já faz isso.
 
 ## Código
 | Arquivo | Papel |
 |---|---|
-| `app/js/core.js` | Regras: pontos, níveis, loja, avisos, link. Sem tela, testável no Node. |
-| `app/js/dados.js` | Armazenamento e backup. |
-| `app/js/foto.js` | Reduz a foto e tira os metadados. |
-| `app/js/desenho.js` | Desenhos em SVG: Poop, escala de Bristol e cartão. |
-| `app/js/app.js`, `app/style.css` | Telas e interações. |
-| `app/sw.js`, `app/manifest.webmanifest` | Uso offline e instalação. Arquivo novo em `app/` entra na lista do `sw.js`. |
+| `app/` | Página, estilos, ícones e manifesto, nas convenções do Next.js. |
+| `components/mypoop.js` | Estado e ações. |
+| `components/telas.js`, `dialogos.js`, `pecas.js` | Telas, diálogos e peças repetidas. |
+| `components/desenho.js` | Desenhos em SVG: Poop, escala de Bristol e cartão. |
+| `lib/core.js` | Regras: pontos, níveis, loja, avisos, link. Sem tela, testável no Node. |
+| `lib/dados.js` | Armazenamento e backup. |
+| `lib/foto.js` | Reduz a foto e tira os metadados. |
+| `public/sw.js` | Uso offline. A lista de arquivos sai do próprio HTML gerado. |
 
 ## Caminho para o Android
-Sugestão da IA, a confirmar: empacotar a pasta `app/` com o [Capacitor](https://capacitorjs.com/), que coloca um site dentro de um app Android. As regras e telas seguem iguais; `dados.js` e `foto.js` são os pontos previstos para trocar por armazenamento e câmera nativos. O lembrete diário, no estilo BeReal, entra nessa etapa. Antes de ir para a loja, conferir as regras do Google Play para apps de saúde e imagens sensíveis.
+Sugestão da IA, a confirmar: empacotar a pasta `out/` com o [Capacitor](https://capacitorjs.com/), que coloca um site dentro de um app Android. As regras e telas seguem iguais; `dados.js` e `foto.js` são os pontos previstos para trocar por armazenamento e câmera nativos. O lembrete diário, no estilo BeReal, entra nessa etapa. Antes de ir para a loja, conferir as regras do Google Play para apps de saúde e imagens sensíveis.
 
 ## Fontes de saúde
 Conteúdo educativo, **ainda sem revisão de um profissional de saúde**.

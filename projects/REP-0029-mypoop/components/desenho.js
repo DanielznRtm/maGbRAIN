@@ -1,8 +1,8 @@
 // Desenhos próprios em SVG: o Poop, os tipos da escala de Bristol e o cartão para compartilhar.
 // As chaves (pele, chapéu, óculos) passam por tabelas; texto livre nunca entra aqui sem esc().
-import { faseDe, nivelDe } from './core.js';
+import { faseDe, nivelDe } from '../lib/core.js';
 
-export const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const TINTA = '#3a2218';
 const PELE = {
   caramelo: ['#c98a4b', '#a86c34', '#e6b47c'],
@@ -60,11 +60,13 @@ function figura({ pele, chapeu, oculos, nivel, humor }) {
 }
 const opcoes = (p, humor) => ({ ...p, nivel: nivelDe(p.xp).nivel, humor });
 
-export const poop = (p, humor = 'bem', titulo = '') =>
-  `<svg class="poop" viewBox="0 0 200 200" ${titulo ? `role="img" aria-label="${esc(titulo)}"` : 'aria-hidden="true"'}>${figura(opcoes(p, humor))}</svg>`;
-export const miniItem = (grupo, chave) => grupo === 'pele'
-  ? `<svg viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="20" fill="${PELE[chave][0]}" stroke="${TINTA}" stroke-width="3"/><path d="M18 28 Q20 18 30 17" fill="none" stroke="${PELE[chave][2]}" stroke-width="4" stroke-linecap="round"/></svg>`
-  : `<svg viewBox="-60 -50 120 70" aria-hidden="true"><g transform="translate(0 ${grupo === 'oculos' ? -14 : 0})" stroke="${TINTA}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">${(grupo === 'oculos' ? OCULOS : CHAPEU)[chave]}</g></svg>`;
+const Svg = ({ desenho, ...props }) => <svg aria-hidden="true" {...props} dangerouslySetInnerHTML={{ __html: desenho }} />;
+
+export const Poop = ({ de, humor = 'bem', feliz }) =>
+  <Svg className={`poop ${feliz ? 'feliz' : ''}`} viewBox="0 0 200 200" desenho={figura(opcoes(de, humor))} />;
+export const MiniItem = ({ grupo, chave }) => grupo === 'pele'
+  ? <Svg viewBox="0 0 60 60" desenho={`<circle cx="30" cy="30" r="20" fill="${PELE[chave][0]}" stroke="${TINTA}" stroke-width="3"/><path d="M18 28 Q20 18 30 17" fill="none" stroke="${PELE[chave][2]}" stroke-width="4" stroke-linecap="round"/>`} />
+  : <Svg viewBox="-60 -50 120 70" desenho={`<g transform="translate(0 ${grupo === 'oculos' ? -14 : 0})" stroke="${TINTA}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">${(grupo === 'oculos' ? OCULOS : CHAPEU)[chave]}</g>`} />;
 
 const FORMAS = {
   1: '<circle cx="22" cy="22" r="8"/><circle cx="46" cy="17" r="9"/><circle cx="72" cy="23" r="8"/><circle cx="34" cy="41" r="8"/><circle cx="60" cy="42" r="9"/>',
@@ -75,7 +77,8 @@ const FORMAS = {
   6: '<path d="M12 37 q-5 -9 5 -12 q0 -10 11 -7 q6 -8 14 -1 q9 -7 15 1 q11 -5 15 4 q13 0 12 9 q8 7 -2 13 q-3 9 -13 5 q-7 8 -15 2 q-9 7 -16 0 q-10 5 -13 -4 q-12 0 -13 -10Z"/><path d="M30 31 q4 -5 8 0 M52 38 q5 -5 9 0 M60 27 q4 -4 7 0" fill="none"/>',
   7: '<path d="M8 41 Q7 31 24 32 Q31 23 46 29 Q60 22 70 31 Q93 30 92 41 Q91 53 50 53 Q9 53 8 41Z"/><circle cx="30" cy="15" r="4"/><circle cx="52" cy="11" r="3"/><circle cx="71" cy="17" r="4"/><path d="M28 43 Q40 39 52 43" fill="none"/>',
 };
-export const bristol = (tipo, cor = '#a0693c') => `<svg class="forma" viewBox="0 0 100 60" aria-hidden="true"><g fill="${cor}" stroke="${TINTA}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">${FORMAS[tipo]}</g></svg>`;
+export const Bristol = ({ tipo, cor = '#a0693c' }) =>
+  <Svg className="forma" viewBox="0 0 100 60" desenho={`<g fill="${cor}" stroke="${TINTA}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">${FORMAS[tipo]}</g>`} />;
 
 /** Imagem 1080x1350 do Poop para mandar no grupo. Sem nenhum dado do diário. */
 export async function cartaoPng(p, seq) {

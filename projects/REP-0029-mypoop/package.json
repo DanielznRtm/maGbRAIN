@@ -3,7 +3,13 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node --test testes/*.test.mjs",
-    "start": "python3 -m http.server 8000 --directory app"
+    "dev": "next dev",
+    "build": "next build",
+    "test": "node --test testes/*.test.mjs"
+  },
+  "dependencies": {
+    "next": "^16.5.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   }
 }

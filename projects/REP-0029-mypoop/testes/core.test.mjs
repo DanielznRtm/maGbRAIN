@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as C from '../app/js/core.js';
+import * as C from '../lib/core.js';
 
 const AGORA = new Date(2026, 11, 16, 15, 0).getTime();
 const H = 3600e3, D = 24 * H;

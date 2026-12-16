@@ -1,12 +1,12 @@
 # Estado atual
 
-- Entrega em foco: protótipo web instalável
+- Entrega em foco: protótipo web instalável, em Next.js
 - Estado: building
 - Pessoa de referência: a confirmar
 - Última atualização: 2026-12-16
 
 ## O que existe e foi verificado
-Registro, Poop, diário, conteúdo educativo, turma por link, backup e uso offline. Testes e limites na [passagem de trabalho](handoffs/2026-12-16-prototipo-web.md).
+Registro, Poop, diário, conteúdo educativo, turma por link, backup e uso offline. Testes e limites nas passagens de trabalho do [protótipo](handoffs/2026-12-16-prototipo-web.md) e da [migração para Next.js](handoffs/2026-12-16-nextjs.md).
 
 ## Trabalho ativo
 Branch `feat/rep-0029-mypoop-web`. Ainda sem Issue.
