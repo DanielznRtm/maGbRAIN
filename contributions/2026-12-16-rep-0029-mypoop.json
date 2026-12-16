@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-16-rep-0029-mypoop",
+  "date": "2026-12-16",
+  "ideas": [
+    "REP-0029"
+  ],
+  "summary": "Registro da ideia MyPoop: app Android que recebe fotos de cocô com fins educativos e de saúde, dá pontos para cuidar de um bichinho virtual (o Poop) e tem uma comunidade para comparar os Poops.",
+  "types": [
+    "ideation"
+  ],
+  "participants": [
+    "daniel"
+  ],
+  "attribution": "confirmed",
+  "attribution_source": "Daniel (DanielznRtm) pediu o registro numa sessão com Claude Code em 16/12/2026 e confirmou o próprio nome público e usuário do GitHub. Outros coautores podem entrar nesta mesma ficha quando confirmarem.",
+  "tools": [
+    "Claude Code"
+  ],
+  "evidence": [
+    {
+      "label": "Proposta REP-0029",
+      "path": "ideas/REP-0029-mypoop/IDEA.md"
+    }
+  ]
+}
