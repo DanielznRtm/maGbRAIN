@@ -8,9 +8,13 @@
   "types": [
     "ideation"
   ],
-  "participants": [],
-  "attribution": "pending",
-  "attribution_source": "Proponente pediu o registro numa sessão com Claude Code em 16/12/2026, mas ainda não informou o nome público ou @GitHub para o crédito; atribuição pendente até a confirmação.",
+  "participants": [
+    "daniel",
+    "fkumagae",
+    "pedrocamargolince"
+  ],
+  "attribution": "confirmed",
+  "attribution_source": "Daniel pediu o registro numa sessão com Claude Code em 16/12/2026 e informou que a ideia é dele, de Felipe Kumagae e de PedroCamargo. Felipe (fkumagae) e PedroCamargoLINCE já tinham perfis públicos confirmados; a participação deles na ideia foi informada por Daniel e fica para os dois revisarem no PR.",
   "tools": [
     "Claude Code"
   ],

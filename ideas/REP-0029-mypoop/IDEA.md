@@ -17,7 +17,7 @@ Um app para Android que guarda e trata fotos de cocô enviadas pelas pessoas, co
 > A ideia é ser um app para android para armazenar e tratar imagens de coco enviadas pelos usuarios com propositos educacionais e de saúde. Ao mandar a imagem do coco, o usuario ganha pontos para melhorar seu proprio Poop (Bichinho estilo Pou), a ideia é fazer uma comunidade para as pessoas compararem seu Poop, como se fosse um BeReal porém do proprio coco.
 
 ## Origem e autoria
-Proposta trazida ao mapa em 16/12/2026, numa sessão com Claude Code. **Autoria a confirmar**: o proponente ainda não informou o nome público ou @GitHub que deve receber o crédito. Ficha em contributions/2026-12-16-rep-0029-mypoop.json, com atribuição pendente.
+Proposta trazida ao mapa em 16/12/2026 por **Daniel**, numa sessão com Claude Code. Ideia de Daniel, **Felipe (fkumagae)** e **PedroCamargoLINCE**, segundo Daniel; ficha desta entrega em contributions/2026-12-16-rep-0029-mypoop.json.
 
 ## Sugestões da IA (opcional)
 Sugestões, não decisões humanas:
@@ -28,4 +28,4 @@ Sugestões, não decisões humanas:
 - **Primeira entrega pequena:** um protótipo que tira a foto, deixa a pessoa marcar o tipo na escala de Bristol e dá pontos ao bichinho, tudo local, antes de classificação automática e comunidade.
 
 ## Próxima contribuição (opcional)
-Confirmar a autoria e decidir o escopo da primeira versão (o que fica no aparelho, o que vai para a comunidade).
+Decidir o escopo da primeira versão (o que fica no aparelho, o que vai para a comunidade).
