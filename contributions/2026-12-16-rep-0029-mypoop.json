@@ -9,12 +9,10 @@
     "ideation"
   ],
   "participants": [
-    "daniel",
-    "fkumagae",
-    "pedrocamargolince"
+    "daniel"
   ],
   "attribution": "confirmed",
-  "attribution_source": "Daniel pediu o registro numa sessão com Claude Code em 16/12/2026 e informou que a ideia é dele, de Felipe Kumagae e de PedroCamargo. Felipe (fkumagae) e PedroCamargoLINCE já tinham perfis públicos confirmados; a participação deles na ideia foi informada por Daniel e fica para os dois revisarem no PR.",
+  "attribution_source": "Daniel (DanielznRtm) pediu o registro numa sessão com Claude Code em 16/12/2026 e confirmou o próprio nome público e usuário do GitHub. Outros coautores podem entrar nesta mesma ficha quando confirmarem.",
   "tools": [
     "Claude Code"
   ],
