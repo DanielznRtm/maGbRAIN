@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-16-rep-0028-magbite",
+  "date": "2026-12-16",
+  "ideas": [
+    "REP-0028"
+  ],
+  "summary": "Integração do protótipo MagBite V2 ao mapa, com editor de contornos, visualização sintética e documentação de limites.",
+  "types": [
+    "ideation",
+    "design",
+    "code",
+    "documentation"
+  ],
+  "participants": [
+    "fkumagae"
+  ],
+  "attribution": "confirmed",
+  "attribution_source": "Felipe (fkumagae) confirmou o crédito público no protocolo do repositório e solicitou e conduziu a proposta e integração.",
+  "tools": [
+    "ChatGPT"
+  ],
+  "evidence": [
+    {
+      "label": "Protótipo web",
+      "path": "projects/REP-0028-magbite/app/index.html"
+    },
+    {
+      "label": "Passagem de trabalho",
+      "path": "projects/REP-0028-magbite/handoffs/2026-12-16-integracao.md"
+    }
+  ]
+}
